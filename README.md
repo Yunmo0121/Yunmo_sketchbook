@@ -1,132 +1,33 @@
-# Yunmo Sketchbook ✎
+# Yunmo Sketchbook
 
-**Code · Worlds in Progress**
+[Live site / 在线访问](https://yunmo0121.github.io/Yunmo_sketchbook/) · [English](#english) · [中文](#中文)
 
-**[Visit My Portfolio Website ↗](https://yunmo0121.github.io/Yunmo_sketchbook/)**
+## English
 
-A hand-drawn creative portfolio exploring game design, interactive mathematics, computational neuroscience, and little worlds in progress.
+I’m Yunmo. This is my hand-drawn portfolio of games, simulations and works in progress.
 
-\*Still learning, still making, still wondering what if?
+- **Little Steps** follows a small robot through a storybook world where you can try pathfinding and reinforcement learning. [Play](https://yunmo0121.github.io/Little-Steps/) · [Code](https://github.com/Yunmo0121/Little-Steps)
+- **Wonderfield** is an interactive maths magazine. The first issue uses a firefly simulation to explore how groups fall into sync. [Read](https://yunmo0121.github.io/wonderfield/) · [Code](https://github.com/Yunmo0121/wonderfield)
+- **Neural Tidepool** is a computational neuroscience lab in the browser. In the first lab, you can change the input current and measure how a neuron fires. [Open lab](https://yunmo0121.github.io/Neural-Tidepool/) · [Code](https://github.com/Yunmo0121/Neural-Tidepool)
 
-## About This Sketchbook
+## 中文
 
-Yunmo Sketchbook is intentionally more like an open notebook than a conventional portfolio.
+我是 Yunmo。这里收录了我正在做的游戏、模拟实验和手绘草稿。
 
-Its irregular ink marks, handwritten headings, playful illustrations, and loose page layouts make space for projects **and** the process of designing them.
+- **Little Steps** 是一款绘本风冒险游戏。你可以跟着小机器人探索不同路线，试试寻路算法和强化学习。[试玩](https://yunmo0121.github.io/Little-Steps/) · [源码](https://github.com/Yunmo0121/Little-Steps)
+- **Wonderfield** 是一本可以动手玩的数学杂志。第一期用萤火虫模拟来探索一群个体如何逐渐同步。[阅读](https://yunmo0121.github.io/wonderfield/) · [源码](https://github.com/Yunmo0121/wonderfield)
+- **Neural Tidepool** 是一个浏览器里的计算神经科学实验室。第一个实验可以调节输入电流，观察和测量神经元的放电。[进入实验室](https://yunmo0121.github.io/Neural-Tidepool/) · [源码](https://github.com/Yunmo0121/Neural-Tidepool)
 
-Each project entry explores its motivation, working ideas, technical foundations, and current state — including things that are not finished yet.
+## Run locally / 本地运行
 
-The website is built with **HTML, CSS, and vanilla JavaScript**.
+The site uses HTML, CSS and vanilla JavaScript. It runs without a build step and is hosted on GitHub Pages.
 
-## Featured Projects
+网站使用 HTML、CSS 和原生 JavaScript，部署在 GitHub Pages，无需构建。
 
-### 01 · Little Steps
+Run this in the repository root, then open `http://localhost:8000/`.
 
-_Every little step opens a new story._
+在仓库根目录运行以下命令，然后访问 `http://localhost:8000/`。
 
-A storybook robot adventure following Kristie, a curious little robot who learns to navigate unfamiliar worlds and keeps challenging herself.
-
-The project explores pathfinding, reinforcement learning, player rewards, and learning through play.
-
-**Progress:** Seasons 1 and 2 are playable. Season 3 is in design.
-
-[GitHub Repository](https://github.com/Yunmo0121/Little-Steps) · [Play Little Steps](https://yunmo0121.github.io/Little-Steps/)
-
-### 02 · Wonderfield
-
-_A magazine of mathematics you can play with._
-
-An interactive science magazine that turns mathematical phenomena into experiments readers can explore.
-
-Issue 1 investigates synchronisation through firefly simulations, Kuramoto models, mathematical explanations, and reproducible experiments.
-
-**Progress:** Issue 1, _Synchrony_, is published. _Flocks_ is in preparation, and _Life_ is planned.
-
-[GitHub Repository](https://github.com/Yunmo0121/wonderfield) · [Explore Wonderfield](https://yunmo0121.github.io/wonderfield/)
-
-### 03 · Neural Tidepool
-
-_A laboratory for curious minds._
-
-An interactive computational neuroscience laboratory for exploring neural models through simulation, measurement, and experimentation.
-
-The first lab introduces leaky integrate-and-fire neurons, different stimulus waveforms, an oscilloscope, experimental notebooks, and numerical validation.
-
-**Progress:** Lab 1, _Single Neuron_, is available. Further laboratories are planned.
-
-[GitHub Repository](https://github.com/Yunmo0121/Neural-Tidepool) · [Open the Lab](https://yunmo0121.github.io/Neural-Tidepool/)
-
-## Turn the Pages
-
-- **Home** — Meet Yunmo in a freehand sketchbook introduction.
-- **Library** — Explore projects and illustrated field notes.
-- **Notes** — Discover revisions, ideas, and marginalia.
-- **Stars** — Follow a hand-drawn brainstorming map.
-- **Drawer** — A space for smaller experiments and ideas still taking shape.
-
-## Design Language
-
-Warm paper, charcoal-like linework, irregular ink blocks, generous whitespace, and a little red-pencil emphasis.
-
-Drawings are deliberately simple: a few lines should be enough to tell a story.
-
-The individual project pages follow a shared visual language while keeping their own identities.
-
-## Built With
-
-- HTML5, CSS3, and vanilla JavaScript
-- SVG illustrations and hand-drawn visual elements
-- Responsive page layouts
-- GitHub Pages for static hosting
-
-No backend, API keys, or build process are required for the portfolio itself.
-
-## Run Locally
-
-Download or clone the repository and open `index.html` in a modern browser.
-
-Alternatively, start a local server:
-
-```bash
+```sh
 python3 -m http.server 8000
 ```
-
-Then visit `http://localhost:8000/`.
-
-## Project Structure
-
-```text
-Yunmo_sketchbook/
-├── index.html
-├── app.js
-├── styles.css
-├── v2.css
-├── science.css
-├── favicon.svg
-├── assets/
-└── README.md
-```
-
-## Publishing & Updates
-
-The portfolio is hosted using GitHub Pages.
-
-Configure deployment under **Settings → Pages** using the `main` branch and `/(root)` directory.
-
-Project descriptions, sketches, and experiments will continue to evolve alongside their respective repositories.
-
-## A Note From Yunmo
-
-This is a collection of works in progress, not a claim that every idea is finished.
-
-I am interested in building experiences that make abstract things tangible — an algorithm you can follow, a mathematical pattern you can play with, or a neuron you can experiment on.
-
-_Small experiments, big curiosity._
-
-**More pages to come. ✳**
-
----
-
-Yunmo Sketchbook · Portfolio Edition V2.2.6# Yunmo Sketchbook
-
-A hand-drawn, English-language personal portfolio. Open `index.html` to explore; no build step is required.
